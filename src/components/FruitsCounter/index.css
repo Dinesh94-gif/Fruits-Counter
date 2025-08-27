@@ -1,0 +1,118 @@
+/* Write your CSS here */
+.fruits-counter-container {
+  background-color: #ffd569;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fruits-counter {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 16px;
+  width: 90%;
+  padding: 24px;
+  max-width: 111px;
+}
+
+@media screen and (min-width: 768px) {
+  .fruits-counter {
+    padding-top: 96px;
+    padding-bottom: 96px;
+    padding-left: 64px;
+    padding-right: 64px;
+    width: 80%;
+  }
+}
+
+.count-text {
+  font-size: 20px;
+  font-family: 'Roboto';
+  font-weight: 700;
+  text-align: center;
+  color: #000000;
+}
+
+@media screen and (min-width: 768px) {
+  .count-text {
+    font-size: 48px;
+  }
+}
+
+.count {
+  color: #ffd569;
+}
+
+.counters-control-container {
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  .counters-control-container {
+    flex-direction: row;
+  }
+}
+
+.counter-control {
+  display: flex;
+  flex-direction: column;
+  margin-left: 16px;
+  margin-right: 16px;
+  margin-top: 32px;
+}
+
+@media screen and (min-width: 768px) {
+  .counter-control {
+    margin-left: 48px;
+    margin-right: 48px;
+    margin-top: 96px;
+  }
+}
+
+.fruit-image {
+  height: 200px;
+  width: 175px;
+}
+
+@media screen and (min-width: 992px) {
+  .fruit-image {
+    height: 275px;
+    width: 296px;
+  }
+}
+
+.button-container {
+  margin-top: 24px;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .button-container {
+    margin-top: 48px;
+  }
+}
+
+.button {
+  background-color: #007bff;
+  color: #ffffff;
+  font-size: 12px;
+  font-family: 'Roboto';
+  border: none;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 768px) {
+  .button {
+    font-size: 16px;
+  }
+}
